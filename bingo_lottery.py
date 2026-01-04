@@ -47,7 +47,7 @@ class BingoLottery:
         """かめはめ波の画像を読み込み"""
         try:
             for i in range(1, 4):
-                img_path = f"pics/kamehameha{i}.jpg"
+                img_path = f"pics/pic{i}.jpg"
                 if os.path.exists(img_path):
                     img = Image.open(img_path)
                     # 画像をリサイズ（キャラクターが左側に表示されるように）
